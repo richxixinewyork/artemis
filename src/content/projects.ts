@@ -334,6 +334,7 @@ export const projects: Project[] = [
     discipline: 'Beauty · Luxury Brand Strategy · Social Commerce',
     role: 'Founder & Brand Director',
     period: '2023 – Present',
+    location: 'New York & Seoul',
     status: 'ongoing',
     tone: 'sage',
     summary:
